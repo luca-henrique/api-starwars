@@ -18,6 +18,17 @@ API Proxy para a Star Wars API (SWAPI) desenvolvida com FastAPI, focada em perfo
 - **Ordenação Local**: Suporte a ordenação por campos (ex: `name`, `height`) na página atual.
 - **Autenticação**: Validação via Header `X-API-KEY`.
 
+## Recursos Disponíveis
+
+A API oferece acesso aos seguintes recursos do universo Star Wars:
+
+- **Personagens** (`/people`): Buscar listagem de personagens.
+- **Filmes** (`/films`): Buscar listagem de filmes.
+- **Planetas** (`/planets`): Buscar listagem de planetas.
+- **Naves** (`/starships`): Buscar listagem de naves estelares.
+
+Todos os recursos suportam paginação (`page`), busca (`search`) e ordenação (`sort_by`).
+
 ## Como Rodar
 
 ### Pré-requisitos
@@ -79,7 +90,7 @@ Para rodar os testes unitários:
 
 ```bash
 # Instale dependências de teste se necessário (já inclusas no requirements.txt)
-pytest tests/
+python3 -m pytest tests/
 ```
 
 ## Exemplo de Uso
